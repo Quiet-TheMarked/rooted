@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rooted
 
-## Getting Started
+Rooted is an anonymous platform for sharing real CBD experiences in a calm, privacy-focused environment.
 
-First, run the development server:
+The project is centered around honest storytelling rather than medical claims or social-media style engagement.
+
+## Features
+
+* Anonymous story submissions
+* Moderation and approval system
+* Structured story format
+* Privacy-focused approach
+* Responsive modern UI
+* Topic-based browsing
+
+## Tech Stack
+
+* Next.js
+* TypeScript
+* TailwindCSS
+* Prisma
+* SQLite
+
+## Vision
+
+Rooted aims to become a trustworthy platform for discovering real experiences related to CBD and wellness, while prioritizing privacy, simplicity, and meaningful interaction over addictive social features.
+
+Future phases may include:
+
+* Personalized story discovery
+* Mood/progress tracking
+* Mobile application
+* Research partnerships
+* Wellness-focused tools and clinics
+
+## Local Setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Status
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Early prototype / actively evolving.
